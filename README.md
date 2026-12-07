@@ -1,59 +1,64 @@
-![Header](src/GitHub_README.png)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="src/header-light.svg">
+  <img alt="Nicolò Bargellesi: AI Engineer and Tech Manager" src="src/header-dark.svg" width="100%">
+</picture>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/nicolo-bargellesi/"><img src="src/chip-btn-linkedin.svg" height="40" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:bargellesi.n@gmail.com"><img src="src/chip-btn-email.svg" height="40" alt="Email"></a>&nbsp;
+  <a href="https://github.com/iambarge/the-barge-ai"><img src="src/chip-btn-portfolio.svg" height="40" alt="Portfolio: The Barge"></a>&nbsp;
+  <a href="https://www.instagram.com/iambarge/"><img src="src/chip-btn-instagram.svg" height="40" alt="Instagram"></a>
+</p>
 
 # Hello, World! <img src="src/wave.gif" width="30px">
 
-My name is Nicolò Bargellesi and I'm an AI Engineer & Tech Manager with an MSc in Automation Engineering. I'm from Italy, from Montebelluna (near Venice! :rowboat:), and currently working as Electronics Department Coordinator at Dainese <img src="src/Dainese_isologo.png" height="16px">, where I lead the R&D of electronics and software across all our product categories. You can find me on [<img src="src/linkedin_icon.png" width="16" height="16">][1] and, if you like drones and photography as I do, also on [<img src="src/instagram_icon.png" width="16" height="16">][2].
+My name is Nicolò and I'm an **AI Engineer & Tech Manager** from Montebelluna (near Venice! :rowboat:). Today I coordinate the **Electronics department at Dainese** <img src="src/Dainese_isologo.png" height="16px">, leading the R&D of electronics and software across all our product categories. Before that, I spent five years writing the AI that decides, in milliseconds, when a D|air® airbag has to fire.
 
-<!-- Links to your social media accounts -->
+In short: I moved from loading the barge to steering it. 🧭
 
-[1]: https://www.linkedin.com/in/nicolo-bargellesi/
-[2]: https://www.instagram.com/iambarge/
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="src/numbers-light.svg">
+  <img alt="2 IEEE publications; 5+ years of D|air AI; 2024 D|air Bike, the world's first downhill airbag; 2025 D|air Desert One, Dainese's first Dakar appearance; 2026 Winter Olympics, 90%+ of speed-event athletes used the D|air Ski" src="src/numbers-dark.svg" width="100%">
+</picture>
 
 ## 🧭 What I do now
-After five years writing the AI algorithms behind the Dainese D|air® airbag platforms, I moved from loading the barge to steering it. These days I spend less time committing code and more time:
-- **Coordinating R&D** of electronic and software applications for every Dainese product category
-- **Managing projects** end-to-end: roadmaps, milestones, priorities (PMBOK certified)
-- **Leading people**: internal teams, suppliers, consultants and tech partners
-- **Scouting technologies** worth bringing on board for the next products
+- 🔬 **R&D coordination**: electronic and software applications for every Dainese product category, keeping all disciplines technically aligned
+- 🗺️ **Project management**: roadmaps, milestones and priorities, end-to-end (PMBOK certified)
+- 🤝 **People & partners**: internal teams, suppliers, consultants and tech partners
+- 🔭 **Tech scouting**: finding the next technology worth bringing on board
 
-## 🪂 Highlights from the D|air® years
-- **D|air® Bike**: led ideation, development and testing of the world's first airbag designed specifically for Downhill
-- **D|air® Desert One**: led the development of the first Dainese airbag to race successfully at the Dakar 2025
-- **D|air® Ski 2.0**: improved crash detection for Downhill and Super-G, keeping World Cup athletes safer
-- **D|air® 2025 lineup**: multi-scenario algorithms for the new Smart Air module and the third generation of D|air Racing suits
+## ⚓ The route so far
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="src/timeline-light.svg">
+  <img alt="2015-2020 University of Padova; 2020-2021 Electrolux R&D; 2021-2026 Dainese D|air AI Algorithms Engineer and Tech Team Leader; 2026-today Dainese Electronics Department Coordinator" src="src/timeline-dark.svg" width="100%">
+</picture>
 
 ## :ship: THE BARGE
-[**THE BARGE**](https://github.com/iambarge/the-barge-ai) is a portfolio repository for all the AI related projects I have done for academic, professional, self-learning and hobby purposes. If you are interested go and have a look! 👀
+<a href="https://github.com/iambarge/the-barge-ai"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iambarge/the-barge-ai/main/src/the_barge_AI_project_light.png">
+  <img align="right" width="300" alt="THE BARGE" src="https://raw.githubusercontent.com/iambarge/the-barge-ai/main/src/the_barge_AI_project_dark.png">
+</picture></a>
 
-## 🔧 Technologies & Tools
-**Hands-on**
+[**THE BARGE**](https://github.com/iambarge/the-barge-ai) is my portfolio of AI projects, from academic research to the industrial work I'm proudest of in the **Captain's Log**: machine learning, computer vision, autonomous systems and wearable airbags.
 
-![](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=orange)
-![](https://img.shields.io/badge/Code-MATLAB-informational?style=flat&logo=Matrix&logoColor=white&color=orange)
-![](https://img.shields.io/badge/Code-C++-informational?style=flat&logo=c&logoColor=white&color=orange)
-![](https://img.shields.io/badge/Tools-PyTorch-informational?style=flat&logo=pytorch&logoColor=white&color=orange)
-![](https://img.shields.io/badge/Tools-TensorFlow-informational?style=flat&logo=tensorflow&logoColor=white&color=orange)
-![](https://img.shields.io/badge/Tools-Keras-informational?style=flat&logo=keras&logoColor=white&color=orange)
-![](https://img.shields.io/badge/Tools-OpenCV-informational?style=flat&logo=opencv&logoColor=white&color=orange)
+If you are interested go and have a look! 👀
 
-**On the bridge**
+<br clear="right"/>
 
-![](https://img.shields.io/badge/AI-Edge_AI_&_TinyML-informational?style=flat&logo=tensorflow&logoColor=white&color=orange)
-![](https://img.shields.io/badge/AI-MLOps-informational?style=flat&logo=git&logoColor=white&color=orange)
-![](https://img.shields.io/badge/Cloud-Vertex_AI-informational?style=flat&logo=googlecloud&logoColor=white&color=orange)
-![](https://img.shields.io/badge/Cloud-Gemini-informational?style=flat&logo=googlegemini&logoColor=white&color=orange)
-![](https://img.shields.io/badge/Cloud-AWS-informational?style=flat&logo=amazonwebservices&logoColor=white&color=orange)
-![](https://img.shields.io/badge/Method-Project_Management-informational?style=flat&logo=target&logoColor=white&color=orange)
+## 🔧 Toolbox
+**Hands-on**<br>
+<img src="src/chip-python.svg" height="28" alt="python"> <img src="src/chip-matlab.svg" height="28" alt="matlab"> <img src="src/chip-cpp.svg" height="28" alt="cpp"> <img src="src/chip-pytorch.svg" height="28" alt="pytorch"> <img src="src/chip-tensorflow.svg" height="28" alt="tensorflow"> <img src="src/chip-keras.svg" height="28" alt="keras"> <img src="src/chip-opencv.svg" height="28" alt="opencv">
 
-## 🏆 Badges & Trophies
-### [Hacktoberfest](https://hacktoberfest.com/)
-| 2020 | 2021 | 2022 |
-| -- | -- | -- |
-| <img src="src/hacktoberfest2020.svg" height="50px"> | <img src="src/hacktoberfest2021.svg" height="50px"> | <img src="https://res.cloudinary.com/practicaldev/image/fetch/s--rX-dH2o3--/c_limit,f_auto,fl_progressive,q_80,w_180/https://dev-to-uploads.s3.amazonaws.com/uploads/badge/badge_image/206/ht-badge.png" height="50px"> |
-### Holopin Badges
-[![@iambarge's Holopin board](https://holopin.me/iambarge)](https://holopin.io/@iambarge)
+**On the bridge**<br>
+<img src="src/chip-edgeai.svg" height="28" alt="edgeai"> <img src="src/chip-mlops.svg" height="28" alt="mlops"> <img src="src/chip-vertexai.svg" height="28" alt="vertexai"> <img src="src/chip-gemini.svg" height="28" alt="gemini"> <img src="src/chip-aws.svg" height="28" alt="aws"> <img src="src/chip-pm.svg" height="28" alt="pm">
 
-## 📈 GitHub Stats
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=iambarge&langs_count=3&hide_border=true&title_color=F27E3F&text_color=ffffff&bg_color=0D1117)
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=iambarge&show_icons=true&title_color=F27E3F&text_color=ffffff&icon_color=F27E3F&bg_color=0D1117&hide_border=true&include_all_commits=true&count_private=true&custom_title=Interactions&line_height=27)
+---
+
+<p align="center">
+  <sub>🏆 Hacktoberfest contributor</sub><br>
+  <img src="src/hacktoberfest2020.svg" height="34"> &nbsp;
+  <img src="src/hacktoberfest2021.svg" height="34"> &nbsp;
+  <img src="https://res.cloudinary.com/practicaldev/image/fetch/s--rX-dH2o3--/c_limit,f_auto,fl_progressive,q_80,w_180/https://dev-to-uploads.s3.amazonaws.com/uploads/badge/badge_image/206/ht-badge.png" height="34">
+  <br><br>
+  <sub>Off duty: travelling, and flying a drone when the place deserves it ✈️</sub>
+</p>
