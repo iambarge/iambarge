@@ -58,7 +58,7 @@ If you are interested go and have a look! 👀
   <sub>🏆 Hacktoberfest contributor</sub><br>
   <img src="src/hacktoberfest2020.svg" height="34"> &nbsp;
   <img src="src/hacktoberfest2021.svg" height="34"> &nbsp;
-  <img src="https://res.cloudinary.com/practicaldev/image/fetch/s--rX-dH2o3--/c_limit,f_auto,fl_progressive,q_80,w_180/https://dev-to-uploads.s3.amazonaws.com/uploads/badge/badge_image/206/ht-badge.png" height="34">
+  <img src="src/hacktoberfest2022.png" height="34">
   <br><br>
   <sub>Off duty: travelling, and flying a drone when the place deserves it ✈️</sub>
 </p>
