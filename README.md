@@ -12,7 +12,7 @@
 
 # Hello, World! <img src="src/wave.gif" width="30px">
 
-My name is Nicolò and I'm an **AI Engineer & Tech Manager** from Montebelluna (near Venice! :rowboat:). Today I coordinate the **Electronics department at Dainese** <img src="src/Dainese_isologo.png" height="16px">, leading the R&D of electronics and software across all our product categories. Before that, I spent five years writing the AI that decides, in milliseconds, when a D|air® airbag has to fire.
+My name is Nicolò and I'm an **AI Engineer & Tech Manager** from Vicenza (near Venice! :rowboat:). Today I coordinate the **Electronics department at Dainese** <img src="src/Dainese_isologo.png" height="16px">, leading the R&D of electronics and software across all our product categories. Before that, I spent five years writing the AI that decides, in milliseconds, when a D|air® airbag has to fire.
 
 In short: I moved from loading the barge to steering it. 🧭
 
