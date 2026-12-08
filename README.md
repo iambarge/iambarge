@@ -34,10 +34,14 @@ In short: I moved from loading the barge to steering it. 🧭
 </picture>
 
 ## :ship: THE BARGE
-<a href="https://github.com/iambarge/the-barge-ai"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iambarge/the-barge-ai/main/src/the_barge_AI_project_light.png">
-  <img align="right" width="300" alt="THE BARGE" src="https://raw.githubusercontent.com/iambarge/the-barge-ai/main/src/the_barge_AI_project_dark.png">
-</picture></a>
+<p align="center">
+  <a href="https://github.com/iambarge/the-barge-ai">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iambarge/the-barge-ai/main/src/the_barge_AI_project_light.png">
+      <img width="420" alt="THE BARGE" src="https://raw.githubusercontent.com/iambarge/the-barge-ai/main/src/the_barge_AI_project_dark.png">
+    </picture>
+  </a>
+</p>
 
 [**THE BARGE**](https://github.com/iambarge/the-barge-ai) is my portfolio of AI projects, from academic research to the industrial work I'm proudest of in the **Captain's Log**: machine learning, computer vision, autonomous systems and wearable airbags.
 
