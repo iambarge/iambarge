@@ -58,7 +58,7 @@ If you are interested go and have a look! 👀
   <sub>🏆 Hacktoberfest contributor</sub><br>
   <img src="src/hacktoberfest2020.svg" height="34"> &nbsp;
   <img src="src/hacktoberfest2021.svg" height="34"> &nbsp;
-  <img src="src/hacktoberfest2022.png" height="34">
+  <img src="src/hacktoberfest2022.webp" height="34">
   <br><br>
   <sub>Off duty: travelling, and flying a drone when the place deserves it ✈️</sub>
 </p>
