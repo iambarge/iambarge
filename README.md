@@ -18,7 +18,7 @@ In short: I moved from loading the barge to steering it. 🧭
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="src/numbers-light.svg">
-  <img alt="2 IEEE publications; 5+ years of D|air AI; 2024 D|air Bike, the world's first downhill airbag; 2025 D|air Desert One, Dainese's first Dakar appearance; 2026 Winter Olympics, 90%+ of speed-event athletes used the D|air Ski" src="src/numbers-dark.svg" width="100%">
+    <img alt="2 IEEE publications; 5+ years of D|air AI; 2024 D|air Bike, the world's first downhill airbag; 2025 D|air Desert One, Dainese's first Dakar appearance; 2026 Winter Olympics, 90%+ of speed-event athletes used the D|air Ski; 2027 Dainese Smart GO, the app side of a revolution in airbag technology" src="src/numbers-dark.svg" width="100%">
 </picture>
 
 ## 🧭 What I do now
